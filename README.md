@@ -10,15 +10,25 @@ Both platforms compile the same BeatPlay UI, library, extraction, lyrics and Lis
 
 ## Screenshots
 
-![Full-screen player with word-synced lyrics](docs/screenshots/lyrics-fullscreen.png)
+### Desktop
 
-| Home | Explore |
+| Home | Login / Register | Search | Explore |
+| --- | --- | --- | --- |
+| ![Home](docs/screenshots/home.png) | ![Auth](docs/screenshots/auth.png) | ![Search](docs/screenshots/search.png) | ![Explore](docs/screenshots/explore.png) |
+
+| Lyrics Fullscreen | Queue |
 | --- | --- |
-| ![Home](docs/screenshots/home.png) | ![Explore](docs/screenshots/explore.png) |
-| **Search** | **Artist page with lyrics panel** |
-| ![Search](docs/screenshots/search.png) | ![Artist page with lyrics panel](docs/screenshots/artist-lyrics.png) |
-| **Up next queue** | |
-| ![Queue](docs/screenshots/queue.png) | |
+| ![Lyrics](docs/screenshots/lyrics-fullscreen.png) | ![Queue](docs/screenshots/queue.png) |
+
+### Android
+
+| Home | Lyrics | Auth | Verify Email |
+| --- | --- | --- | --- |
+| ![Android Home](tampilan/tampilan android/tampilan_home.jpeg) | ![Android Lyrics](tampilan/tampilan android/tampilan_Lirik.jpeg) | ![Android Auth](tampilan/tampilan android/tampilan_masuk&daftar.jpeg) | ![Android Verify](tampilan/tampilan android/tampilan_verifykasi_email.jpeg) |
+
+| Password | Register |
+| --- | --- |
+| ![Android Password](tampilan/tampilan android/tampilan_masukkan%20katasandi.jpeg) | ![Android Register](tampilan/tampilan android/tampilan_daftar.jpeg) |
 
 ## Features
 
