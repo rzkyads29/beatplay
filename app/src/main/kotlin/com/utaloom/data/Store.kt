@@ -83,7 +83,7 @@ data class LocalPlaylist(val id: String, val name: String, val songs: List<Song>
 
 @Serializable
 data class Settings(
-    val darkMode: String = "system", // system | dark | light
+    val darkMode: String = "dark", // dark | light | system; "dark" default because the identity is Deep Obsidian
     val dynamicColor: Boolean = true,
     val audioQuality: String = "HIGH", // AUTO | HIGH | LOW
     val volume: Int = 80,
