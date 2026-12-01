@@ -22,13 +22,13 @@ Both platforms compile the same BeatPlay UI, library, extraction, lyrics and Lis
 
 ### Android
 
-| Home | Lyrics | Auth | Verify Email |
-| --- | --- | --- | --- |
-| ![Android Home](tampilan/tampilan android/tampilan_home.jpeg) | ![Android Lyrics](tampilan/tampilan android/tampilan_Lirik.jpeg) | ![Android Auth](tampilan/tampilan android/tampilan_masuk&daftar.jpeg) | ![Android Verify](tampilan/tampilan android/tampilan_verifykasi_email.jpeg) |
+| Home | Lyrics | Auth |
+| --- | --- | --- |
+| ![Android Home](docs/screenshots/android-home.jpeg) | ![Android Lyrics](docs/screenshots/android-lyrics.jpeg) | ![Android Auth](docs/screenshots/android-auth.jpeg) |
 
-| Password | Register |
-| --- | --- |
-| ![Android Password](tampilan/tampilan android/tampilan_masukkan%20katasandi.jpeg) | ![Android Register](tampilan/tampilan android/tampilan_daftar.jpeg) |
+| Verify Email | Password | Register |
+| --- | --- | --- |
+| ![Android Verify](docs/screenshots/android-verify.jpeg) | ![Android Password](docs/screenshots/android-password.jpeg) | ![Android Register](docs/screenshots/android-register.jpeg) |
 
 ## Features
 
