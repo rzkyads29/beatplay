@@ -1,154 +1,154 @@
-# BeatPlay
+<div align="center">
 
-YouTube Music client for **Linux and Windows**.
-Built with Kotlin and Compose Multiplatform (Material 3), with libVLC on desktop.
+<img src="app/icon.png" alt="Logo BeatPlay" width="112" />
 
-Both platforms compile the same BeatPlay UI, library, extraction, lyrics and Listen Together sources. 
+<h1>BeatPlay</h1>
 
-[Android repository](https://github.com/cabrata/utaloom-android) · [Desktop app](https://github.com/cabrata/utaloom) · [Releases](https://github.com/cabrata/utaloom/releases) · [Report an issue](https://github.com/cabrata/utaloom/issues)
+<h3>Musikmu. Koleksimu. Teman mendengarmu.</h3>
 
+<p>Pemutar musik YouTube Music untuk <strong>Android, Windows, dan Linux</strong>.<br />Nikmati lirik karaoke, koleksi musik pribadi, dan dengarkan bareng teman.</p>
 
-## Screenshots
+<p>
+  <a href="https://github.com/rzkyads29/beatplay/releases"><img src="https://img.shields.io/github/v/release/rzkyads29/beatplay?style=flat-square&label=rilis%20terbaru" alt="Rilis terbaru" /></a>
+  <a href="https://github.com/rzkyads29/beatplay/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/rzkyads29/beatplay/build.yml?branch=main&style=flat-square&label=build" alt="Status build" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/lisensi-GPL--3.0-blue?style=flat-square" alt="Lisensi GPL-3.0" /></a>
+</p>
 
-### Desktop
+<br />
 
-| Home | Login / Register | Search | Explore |
-| --- | --- | --- | --- |
-| ![Home](docs/screenshots/home.png) | ![Auth](docs/screenshots/auth.png) | ![Search](docs/screenshots/search.png) | ![Explore](docs/screenshots/explore.png) |
+<p><a href="promo/out/beatplay-promo-16x9.mp4"><img src="promo/out/beatplay-promo-16x9-teaser.gif" alt="Animasi promo BeatPlay — klik untuk video lengkap" width="760" /></a></p>
 
-| Lyrics Fullscreen | Queue |
-| --- | --- |
-| ![Lyrics](docs/screenshots/lyrics-fullscreen.png) | ![Queue](docs/screenshots/queue.png) |
+<p><em>Pratinjau bergerak · klik untuk membuka video promo lengkap</em></p>
+
+<br />
+
+<p><a href="https://github.com/rzkyads29/beatplay/releases"><strong>Unduh BeatPlay</strong></a> · <a href="https://github.com/cabrata/utaloom-android"><strong>Versi Android</strong></a> · <a href="https://github.com/rzkyads29/beatplay/issues/new/choose"><strong>Laporkan bug</strong></a></p>
+
+</div>
+
+<br />
+
+## ✨ Dibuat untuk pengalaman mendengar yang lebih asyik
+
+| 🎧 Dengarkan | 🎤 Ikuti lirik | 👥 Bareng teman |
+|:---|:---|:---|
+| Cari lagu, album, artis, playlist, podcast, dan rilisan baru. Putar radio, atur antrean, shuffle, repeat, sleep timer, serta unduh untuk didengarkan offline. | Nikmati lirik tersinkron dengan sorotan kata demi kata seperti karaoke. Pilih penyedia lirik dan atur romanisasi untuk bahasa Jepang, Korea, Mandarin, Hindi, Punjabi, dan alfabet Kiril. | Buat ruang **Listen Together**, bagikan kode, lalu dengarkan musik dalam sinkronisasi dengan teman. |
+
+Juga tersedia: riwayat dan lagu disukai, playlist lokal, equalizer, normalisasi volume, Automix/crossfade, tema gelap, media keys, system tray, pintasan keyboard, dan MPRIS di Linux.
+
+## 📸 Tampilan aplikasi
+
+### Desktop · Windows & Linux
+
+<div align="center">
+
+<a href="docs/screenshots/home.png"><img src="docs/screenshots/home.png" alt="BeatPlay desktop — beranda" width="48%" /></a>
+<a href="docs/screenshots/lyrics-fullscreen.png"><img src="docs/screenshots/lyrics-fullscreen.png" alt="BeatPlay desktop — lirik tersinkron" width="48%" /></a>
+
+<a href="docs/screenshots/search.png"><img src="docs/screenshots/search.png" alt="BeatPlay desktop — pencarian" width="48%" /></a>
+<a href="docs/screenshots/auth.png"><img src="docs/screenshots/auth.png" alt="BeatPlay desktop — masuk atau daftar" width="48%" /></a>
+
+</div>
 
 ### Android
 
-| Home | Lyrics | Auth |
-| --- | --- | --- |
-| ![Android Home](docs/screenshots/android-home.jpeg) | ![Android Lyrics](docs/screenshots/android-lyrics.jpeg) | ![Android Auth](docs/screenshots/android-auth.jpeg) |
+<div align="center">
 
-| Verify Email | Password | Register |
-| --- | --- | --- |
-| ![Android Verify](docs/screenshots/android-verify.jpeg) | ![Android Password](docs/screenshots/android-password.jpeg) | ![Android Register](docs/screenshots/android-register.jpeg) |
+<a href="docs/screenshots/android-home.jpeg"><img src="docs/screenshots/android-home.jpeg" alt="BeatPlay Android — beranda" width="31%" /></a>
+<a href="docs/screenshots/android-lyrics.jpeg"><img src="docs/screenshots/android-lyrics.jpeg" alt="BeatPlay Android — pemutar dan lirik" width="31%" /></a>
+<a href="docs/screenshots/android-auth.jpeg"><img src="docs/screenshots/android-auth.jpeg" alt="BeatPlay Android — autentikasi" width="31%" /></a>
 
-## Features
+<br />
 
-- Home feed, Explore (new releases, moods & genres, charts), search with suggestions and filters
-- Albums, artists, playlists, podcasts, "Listen again"
-- Player with queue, shuffle, repeat, radio (endless autoplay), sleep timer, volume normalization
-- Native full-screen player that hides the window title bar and system taskbar. Use the full-screen button or F11, and Esc to exit
-- Synced lyrics with word-by-word (karaoke) highlighting. Providers: BetterLyrics, LrcLib, KuGou, Paxsenix, LyricsPlus (off by default), Zemer, YouTube subtitles, YouTube Music. They are tried in order with fallback, and you can reorder or toggle them in Settings → Lyrics providers
-- Offline lyrics romanization for Japanese (Romaji), Korean (Romaja), Chinese (Pinyin), Hindi, Punjabi and the Cyrillic-script languages (Russian, Ukrainian, Serbian, Bulgarian, Belarusian, Kyrgyz, Macedonian), with per-language toggles and an optional "romanization as main line" mode
-- Library: liked songs, history, local playlists, saved albums/artists/playlists
-- Optional YouTube account login (cookie) to see your own library and recommendations
-- Downloads for offline playback
-- **Listen Together**: listen in sync with friends in a shared room
-- Dynamic theme from album art, light/dark mode
-- System tray, media keys, keyboard shortcuts, MPRIS on Linux (desktop media controls)
+<p><em>Beranda · Lirik karaoke · Masuk dan daftar</em></p>
 
-## Install
+</div>
 
-### Requirements
+<details>
+<summary>Lihat layar daftar, verifikasi email, dan kata sandi</summary>
 
-Desktop uses **libVLC**, supplied by the installer/package manager:
+<div align="center">
+<a href="docs/screenshots/android-register.jpeg"><img src="docs/screenshots/android-register.jpeg" alt="BeatPlay Android — daftar" width="31%" /></a>
+<a href="docs/screenshots/android-verify.jpeg"><img src="docs/screenshots/android-verify.jpeg" alt="BeatPlay Android — verifikasi email" width="31%" /></a>
+<a href="docs/screenshots/android-password.jpeg"><img src="docs/screenshots/android-password.jpeg" alt="BeatPlay Android — kata sandi" width="31%" /></a>
+</div>
 
-| Package | VLC |
-|---------|-----|
-| Windows `.msi` | Bundled inside the installer |
-| `.deb` (Debian/Ubuntu) | Pulled in automatically by `sudo apt install ./utaloom_*.deb` |
-| `.rpm` (Fedora) | Pulled in automatically by `sudo dnf install ./utaloom-*.rpm` (needs [RPM Fusion](https://rpmfusion.org/Configuration) for some codecs) |
-| Other / run from source | Install VLC (`sudo pacman -S vlc`, etc.) |
+</details>
 
-If VLC is installed somewhere unusual, set `VLC_PATH` to the folder that contains `libvlc`.
+## ⬇️ Unduh & instal
 
-### Download
+### Windows dan Linux
 
-Grab the latest build from [Releases](../../releases) or the [Actions](../../actions) artifacts:
+Ambil installer terbaru di [**GitHub Releases**](https://github.com/rzkyads29/beatplay/releases).
 
-- **Windows**: `utaloom-x.y.z.msi`
-- **Debian/Ubuntu**: `utaloom_x.y.z_amd64.deb` (`sudo apt install ./utaloom_*.deb`)
-- **Other Linux**: the portable app folder, run `bin/utaloom`
+| Sistem | Paket | Catatan |
+|:---|:---|:---|
+| Windows | `.msi` | libVLC dan Java runtime sudah disertakan. |
+| Debian / Ubuntu | `.deb` | Pasang dengan `sudo apt install ./beatplay_*.deb`; libVLC dipasang otomatis. |
+| Fedora | `.rpm` | Pasang dengan `sudo dnf install ./beatplay-*.rpm`; beberapa codec mungkin memerlukan RPM Fusion. |
+| Linux lainnya | Paket portable | Lihat artefak build di GitHub Actions dan pasang libVLC jika belum tersedia. |
 
-Desktop packages bundle their own Java runtime.
+### Android
 
-## Keyboard shortcuts
+Kunjungi [**repo Android BeatPlay**](https://github.com/cabrata/utaloom-android) untuk APK, catatan rilis, dan petunjuk pemasangan.
 
-| Keys | Action |
-|------|--------|
-| Ctrl + Space | Play / pause |
-| Ctrl + → / ← | Next / previous |
-| Ctrl + ↑ / ↓ | Volume up / down |
-| Ctrl + L | Like current song |
-| F11 | Toggle full-screen player (with a current song) |
-| Esc | Exit full screen |
-| Alt + ← | Back |
-| Media keys | Play/pause, next, previous |
+## 🔑 Login YouTube Music
 
-## Listen Together
+Versi desktop menggunakan cookie YouTube Music untuk mengakses koleksi dan rekomendasi akun:
 
-Open **Together**, enter a username, then **Create room** and share the code, or **Join room** with a friend's code.
-Everyone in a room must use the same server.
+1. Masuk ke [music.youtube.com](https://music.youtube.com) di browser.
+2. Buka DevTools → **Network**, muat ulang halaman, lalu pilih request ke `music.youtube.com`.
+3. Salin header request `Cookie` dan tempel di **Settings → Account** pada BeatPlay.
 
-The default server is `wss://utaloom.caliph.dev/ws`. You can change it in **Settings**.
+**Cookie sama rahasianya dengan kata sandi.** Cookie disimpan lokal di perangkat, tidak dienkripsi. Jangan bagikan cookie atau file `settings.json`.
 
-## Signing in
+## 📁 Lokasi data
 
-BeatPlay has no embedded browser, so sign-in uses your YouTube Music cookie:
-
-1. Open https://music.youtube.com in your browser and sign in.
-2. Open DevTools (F12) → Network, reload, click any request to `music.youtube.com`.
-3. Copy the full `Cookie` request header.
-4. Paste it in **Settings → Account**.
-
-The cookie is stored only on your device and is **not encrypted**. On Linux the settings file is owner-only. On Windows it inherits your user-profile folder permissions. Treat it like a password and never share `settings.json`.
-
-## Data location
-
-| OS | Folder |
-|----|--------|
+| Sistem | Lokasi |
+|:---|:---|
 | Windows | `%APPDATA%\utaloom` |
 | Linux | `~/.local/share/utaloom` |
 
-## Build from source
+## ⌨️ Pintasan desktop
 
-Requires JDK 21 and VLC 64-bit. Run the Windows installer tasks on Windows, with WiX Toolset 3 installed.
+| Tombol | Fungsi |
+|:---|:---|
+| `Ctrl + Space` | Putar / jeda |
+| `Ctrl + →` / `Ctrl + ←` | Lagu berikutnya / sebelumnya |
+| `Ctrl + ↑` / `Ctrl + ↓` | Volume naik / turun |
+| `Ctrl + L` | Sukai lagu yang diputar |
+| `F11` | Pemutar layar penuh |
+| `Esc` | Keluar dari layar penuh |
+| Tombol media | Putar / jeda, berikutnya, sebelumnya |
+
+## 🤝 Listen Together
+
+Buka **Together**, masukkan nama, lalu pilih **Create room** dan bagikan kodenya — atau gabung dengan kode teman. Semua peserta harus menggunakan server yang sama. Server bawaan: `wss://utaloom.caliph.dev/ws`; bisa diganti di **Settings**.
+
+## 🛠️ Build dari source
+
+Perlu **JDK 21**. Untuk membuat paket desktop Windows, gunakan Windows dan WiX Toolset 3. Paket Windows menyertakan libVLC.
 
 ```bash
-./gradlew :app:run                 # run
-./gradlew :shared:jvmTest :app:test # parser, validation and codec tests
-./gradlew :app:playerSmoke         # real native VLC paused-load/play/seek/pause check
-./gradlew :app:networkSmoke        # live YouTube playback, download and offline playback check
-./gradlew :app:lyricsProbe         # asks every lyrics provider for one song (live network)
-./gradlew :app:ltProbe             # live host/guest check against configured test server
-./gradlew :app:togetherAcceptance  # live desktop app ListenTogether + Player acceptance check
-./gradlew :app:packageDeb          # Linux .deb
-./gradlew :app:packageMsi          # Windows .msi (run on Windows)
-./gradlew :app:createDistributable # portable app folder
+./gradlew :app:run
+./gradlew :shared:jvmTest :app:test
+./gradlew :app:playerSmoke
+./gradlew :app:packageDeb          # Debian / Ubuntu
+./gradlew :app:packageMsi          # Windows
+./gradlew :app:createDistributable # Paket portable
 ```
 
-On a drive without executable permissions, use `bash ./gradlew ...`. On Windows use `gradlew.bat ...` in PowerShell or Command Prompt.
-For remote/headless Linux testing, run with `JAVA_TOOL_OPTIONS=-Dskiko.renderApi=SOFTWARE` under Xvfb.
-GitHub Releases build and publish the desktop installers from `appVersion`.
+Di Windows, jalankan `gradlew.bat <task>` dari PowerShell. Di Linux headless, pengujian UI dapat dijalankan di Xvfb dengan `JAVA_TOOL_OPTIONS=-Dskiko.renderApi=SOFTWARE`.
 
-Project layout:
+CI menjalankan tes parser dan codec, tes player/VLC, uji Automix, lalu membangun paket Linux dan Windows.
 
-- `shared/` Kotlin Multiplatform logic (lyrics parsing, input validation)
-- `innertube/` YouTube Music parsing/API module, with a JVM build and desktop logging shim
-- `app/` shared Compose UI, queue/player logic, Listen Together, downloads and desktop host/adapters
+## ℹ️ Catatan
 
-## Limitations
+- BeatPlay adalah klien pihak ketiga independen dan **tidak berafiliasi dengan Google atau YouTube**.
+- Ketersediaan lagu bergantung pada batasan YouTube, wilayah, dan autentikasi.
+- Login akun YouTube di desktop menggunakan cookie; sinkronisasi balik playlist/lagu ke YouTube, Chromecast, widget, dan pengenalan lagu belum tersedia di desktop.
+- Installer Windows belum ditandatangani; Windows SmartScreen mungkin menampilkan peringatan.
 
-Not available on desktop yet: Google sign-in through a web page (paste your YouTube Music cookie instead), account sync of likes/playlists back to YouTube, song recognition, widgets, Chromecast.
+## 📄 Lisensi
 
-Equalizer, crossfade, gapless playback, Listen Together, Discord Rich Presence and the year-in-review Recap are all available on desktop — this list was previously out of date.
-
-Some tracks may be unavailable because of YouTube client restrictions, regional rules or authentication requirements. Stream extraction uses direct URLs supported by VLC. It intentionally does not advertise SABR or bounded-range playback support. Downloads can use bounded ranges. The interface is currently English. Windows installers are unsigned, so SmartScreen may display a warning.
-
-## Verification
-
-Linux and Windows CI both run parser/input/codec tests plus native VLC paused buffering, play, seek and pause checks, then build their installers. Linux live checks also covered YouTube playback, downloading and offline playback. A separate two-client live check verifies room creation, join approval and playback messages on the default Listen Together server. Account login needs your own cookie and is not automatically exercised by CI.
-
-## License
-
-GPL-3.0. Not affiliated with Google or YouTube.
-
-Parts of `innertube/` and the lyrics providers are derived from the GPL-3.0 project [Metrolist](https://github.com/MetrolistGroup/Metrolist) (credited as the license requires). Utaloom is an independent project and is not affiliated with or endorsed by Metrolist or its maintainers.
+GPL-3.0. Sebagian kode `innertube/` dan penyedia lirik berasal dari proyek [Metrolist](https://github.com/MetrolistGroup/Metrolist) di bawah GPL-3.0, dengan kredit sesuai ketentuan lisensinya.
